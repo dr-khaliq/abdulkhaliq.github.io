@@ -1,0 +1,113 @@
+@font-face{font-family:SiteLora;src:local("Lora-Regular"),url("fonts/Lora_400Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:SiteInter;src:local("Inter-Regular"),url("fonts/Inter_400Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:SiteInter;src:local("Inter-Bold"),url("fonts/Inter_700Bold.ttf") format("truetype");font-weight:700;font-style:normal;font-display:swap}
+@font-face{font-family:BodySerif;src:local("LiberationSerif-Regular"),url("fonts/LiberationSerif-Regular.ttf") format("truetype");font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:BodySerif;src:local("LiberationSerif-Italic"),url("fonts/LiberationSerif-Italic.ttf") format("truetype");font-weight:400;font-style:italic;font-display:swap}
+
+*{box-sizing:border-box}
+body{margin:0;background:white;color:#142942;border-top:5px solid #142942;padding:0 82px 55px;font:16px Inter,SiteInter}
+header,nav,.line,.by,footer{display:flex;align-items:center;justify-content:space-between}
+header{padding:33px 0 27px;border-bottom:4px double #233a52}
+h1,h2,p,h3{margin:0}
+h1{font:500 48px Lora,SiteLora;letter-spacing:-2.2px}
+header p{color:#526073;margin-top:5px;font-size:15px}
+nav{gap:34px;font:500 15px Inter,SiteInter}
+nav a[aria-current]{color:#8a2b37;border-bottom:2px solid;padding:9px 0}
+nav a:last-child{border-left:1px solid #c8ccd0;padding-left:30px}
+main{display:grid;grid-template-columns:308px 1fr;gap:46px;margin-top:42px}
+aside{border-right:1px solid #d2d6da;padding-right:38px}
+img{width:195px;display:block;margin:0 0 25px}
+aside p{font:19px/1.54 "Liberation Serif",BodySerif,Georgia,serif;color:#283749}
+aside h3,.journal{font:600 12px Inter,SiteInter;letter-spacing:1.55px;text-transform:uppercase;color:#892b39}
+aside h3{margin-bottom:14px}
+footer{border-top:1px solid #d2d6da;padding-top:17px;margin-top:22px;flex-wrap:wrap;gap:13px;font:14px Inter,SiteInter;color:#802736}
+footer span{width:100%;font-size:16px}
+.line{border-bottom:1px solid #182f48;padding-bottom:15px}
+h2{font:500 31px Lora,SiteLora;letter-spacing:-1px}
+.line span{color:#862b38;font:500 14px Inter,SiteInter}
+article{padding:22px 0;border-bottom:1px solid #d2d6da}
+time{font:15px Inter,SiteInter;color:#566375}
+article h3{font:400 23px/1.28 Lora,SiteLora;letter-spacing:-.55px;margin:9px 0}
+article p{font:15px Inter,SiteInter;color:#556374}
+article:first-of-type h3{font:400 32px/1.19 Lora,SiteLora;letter-spacing:-1px;margin:12px 0 14px}
+article:first-of-type{padding:26px 0}
+
+.inner aside h2{font-size:36px;margin-bottom:20px}
+.inner aside h3{margin-top:34px}
+.inner aside p{font-size:18px}
+.inner aside div{display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #d2d6da;font:16px Inter,SiteInter}
+.inner aside div:first-of-type{color:#892b39}
+.inner aside small{font:14px Inter,SiteInter;color:#566375}
+.inner aside ul{padding:0;list-style:none;font:18px/1.9 "Liberation Serif",BodySerif,Georgia,serif}
+.inner aside footer{font-size:15px}
+.inner .line:not(:first-child){margin-top:38px}
+.inner article:not(:first-of-type) h3{font-size:22px}
+.inner article p{line-height:1.5}
+.inner .by{gap:18px}
+.inner .journal{line-height:1.5}
+.inner article:first-of-type h3{font-size:28px}
+.inner table{border-collapse:collapse;width:100%;font:15px Inter,SiteInter}
+.inner th,td{text-align:left;padding:14px 0;border-bottom:1px solid #d2d6da}
+.inner th{font:600 11px Inter,SiteInter;letter-spacing:1.4px;text-transform:uppercase;color:#892b39}
+.inner td:last-child,th:last-child{text-align:right}
+.inner td:first-child{width:23%}
+.inner td span{font:18px "Liberation Serif",BodySerif,Georgia,serif;display:block;margin:4px 0}
+.inner td small{color:#546579}
+.inner .lead{padding:23px 0 12px}
+.inner .lead h3{font:400 27px Lora,SiteLora;margin:7px 0}
+.inner .lead p{color:#566375;font-size:15px}
+.inner blockquote{margin:20px 0;font:italic 19px/1.52 "Liberation Serif",BodySerif,Georgia,serif}
+body{max-width:1400px;margin:auto}
+a,button{color:inherit;text-decoration:none}
+button{border:0;background:none;padding:0;font:inherit;cursor:pointer}
+a:hover,button:hover{color:#892b39;text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:2px solid #892b39;outline-offset:3px}
+.skip{position:absolute;top:-90px;padding:10px;background:white}
+.skip:focus{top:6px}
+.jump{position:relative}
+.jump a:after{content:"";position:absolute;inset:0}
+.line{scroll-margin-top:20px}
+.status{font:15px Inter,SiteInter;color:#566375;flex-shrink:0}
+dialog{width:min(670px,94vw);max-height:80vh;border:1px solid #142942;color:inherit;padding:0 28px 20px}
+dialog::backdrop{background:#14294288}
+dialog form{display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;padding:20px 0;background:white;border-bottom:1px solid}
+dialog button{color:#892b39}
+dialog p{margin-top:20px}
+dialog blockquote{padding-bottom:18px;border-bottom:1px solid #d2d6da}
+@media(max-width:1110px){
+ body{padding:0 4vw 40px}
+ main{grid-template-columns:270px 1fr;gap:30px}
+ aside{padding-right:24px}
+ footer{gap:9px;font-size:13px}
+ nav{gap:20px}
+}
+@media(max-width:910px){
+ main{display:block;margin-top:28px}
+ aside{border:0;border-bottom:1px solid #182f48;padding:0 0 24px;margin-bottom:28px;display:flow-root}
+ aside img{float:left;margin:0 26px 12px 0}
+ footer,.inner aside div{justify-content:flex-start;gap:12px}
+ .inner aside h3{margin-top:20px}
+ .inner aside ul{display:flex;gap:0 18px;flex-wrap:wrap}
+ .inner aside blockquote{font-size:17px}
+ h1{font-size:40px}
+ header{gap:20px;flex-wrap:wrap}
+}
+@media(max-width:730px){
+ body{padding:0 5vw 40px}
+ header{padding:20px 0 14px}
+ nav{width:100%;justify-content:space-between;gap:4px;font-size:14px}
+ nav a:last-child{padding-left:10px}
+ .home aside img{width:125px;height:auto;margin-right:18px}
+ .home footer{clear:both;gap:8px}
+ .line,.by{flex-wrap:wrap;gap:8px}
+ h2,.inner aside h2,article:first-of-type h3,.inner .lead h3{font-size:25px}
+ article h3,.inner article:not(:first-of-type) h3{font-size:21px}
+ .journal{font-size:11px;letter-spacing:1px}
+ .inner table,.inner th,.inner td,.inner td span{font-size:14px}
+ .inner th{font-size:10px;letter-spacing:0}
+ .inner td{padding:12px 4px 12px 0}
+ .inner td:last-child{padding-right:0}
+ .inner td:first-child{width:22%}
+ .inner table:first-of-type td:first-child{width:40%}
+}
+.home .profiles a:last-child{margin-left:-.046875px}
